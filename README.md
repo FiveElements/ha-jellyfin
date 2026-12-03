@@ -54,7 +54,7 @@ Assistant.
 
 Then **Settings → Devices & services → Add integration → Jellyfin Control**.
 
-Requires Home Assistant 2026.11 or newer and Jellyfin 10.9 or newer.
+Requires Home Assistant 2026.12 or newer and Jellyfin 10.9 or newer.
 
 ## Setup
 
