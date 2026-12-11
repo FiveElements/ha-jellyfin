@@ -9,7 +9,7 @@ HACS-installable) that browses a Jellyfin library and fully controls Jellyfin
 clients through the REST API. It is a self-contained replacement for the
 official `jellyfin` integration (which depends on `jellyfin-apiclient-python`
 and exposes few controls) and runs next to it: the domain is
-`jellyfin_control`. Requires Python 3.14.2+, Home Assistant 2026.12.0+ and
+`jellyfin_control`. Requires Python 3.14.2+, Home Assistant 2026.12.2+ and
 Jellyfin 10.9+. Declared quality scale is **platinum** (`manifest.json`).
 
 The REST surface was taken from the Kodifin Android remote
@@ -75,7 +75,7 @@ this (or Ubuntu CI) has run:
 MSYS_NO_PATHCONV=1 docker run --rm \
   -v "$PWD:/src" -v ha-jellyfin-pip:/root/.cache/pip -w /src \
   python:3.14-bookworm bash -lc '
-    pip install -q pytest-homeassistant==2026.12.0 pytest-cov==7.1.0 mypy==1.18.2 ruff==0.17.3
+    pip install -q pytest-homeassistant==2026.12.2 pytest-cov==7.1.0 mypy==1.18.2 ruff==0.17.3
     pytest tests -q --cov=custom_components.jellyfin_control --cov-fail-under=95
     mypy custom_components/jellyfin_control
   '
